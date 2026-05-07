@@ -1,7 +1,7 @@
 
 #---------------------------------------Creating account in super anime--------------------------------------
 
-print("  ---------------------------------Welcome to  super anime-------------------------------------")
+print("  ---------------------------------Welcome to super anime-------------------------------------")
 print("please enter some information to create an account")
 FN = input("enter your firstname: ")
 LN = input("enter your lastname: ")
